@@ -6,7 +6,7 @@ Project name : 가천토피아
 1. Main goal
 
 * Preferred time reservation for laundry delivery
-  Send time select & client’s location
+ ` Send time select & client’s location`
 * Show Price table of laundry svc.
 
 * Display current process of laundry svc.
