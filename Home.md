@@ -32,7 +32,10 @@ Project name : 가천토피아
 
 ***
 
- 
-## 4. Time Line
+## 4. Sample Image
+![](http://i67.tinypic.com/30c7s6r.png)
+
+***
+## 5. Time Line
 
 ![](https://user-images.githubusercontent.com/23091958/37968464-23f4b4cc-3209-11e8-94f7-befdbef77ee1.png)
