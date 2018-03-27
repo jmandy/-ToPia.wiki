@@ -4,8 +4,9 @@ Project name : 가천토피아
 ***
 
 1. Main goal
+
 * Preferred time reservation for laundry delivery
--> Send time select & client’s location
+  Send time select & client’s location
 * Show Price table of laundry svc.
 
 * Display current process of laundry svc.
@@ -15,19 +16,22 @@ Project name : 가천토피아
 ***
 
 2. Technical Implementations
+
 * Database
--> JSON (original database)
+ JSON (original database)
 
 * Server
--> MAME server
--> async library (for server connection)
+ MAME server
+ async library (for server connection)
 
 ***
 3. Role Distribution
+
 ![](https://user-images.githubusercontent.com/23091958/37967963-d8f0a34c-3207-11e8-9a36-75978208a739.png)
 
 ***
 
  
 4. Time Line
+
 ![](https://user-images.githubusercontent.com/23091958/37968120-44fe8306-3208-11e8-8b74-adf49a0b2f2e.png)
