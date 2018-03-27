@@ -24,9 +24,10 @@ Project name : 가천토피아
 
 ***
 3. Role Distribution
-
+![](https://user-images.githubusercontent.com/23091958/37967963-d8f0a34c-3207-11e8-9a36-75978208a739.png)
 
 ***
 
  
 4. Time Line
+
