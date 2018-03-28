@@ -4,6 +4,13 @@ Project name : 가천토피아
 
 ***
 
+User Interface(Example)
+
+<img src="https://user-images.githubusercontent.com/23091958/38016131-09b4f31a-32a9-11e8-9f52-eff3e90351a8.png" width="40%" height="40%">
+
+
+***
+
 ## 1. Main goal
 
 * Preferred time reservation for laundry delivery
