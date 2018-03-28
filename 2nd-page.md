@@ -4,8 +4,8 @@
 
 ***
 
-## 4. Sample Image
-![](http://i67.tinypic.com/30c7s6r.png)
+## 4. User interface(Example)
+
 
 ***
 ## 5. Time Line
